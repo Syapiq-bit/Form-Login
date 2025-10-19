@@ -1,0 +1,251 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+
+body,
+input{
+    font-family: 'poppins',sans-serif;
+}
+
+.container{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    padding: 2rem;
+    background-color: #a7a7a7;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.content{
+    width: 100%;
+    max-width: 820px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 20px 1px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.contact-info{
+    padding: 2.3rem 2.2rem;
+    position: relative;
+}
+
+.contact-info::before{
+    content: "";
+    position: absolute;
+    width: 110px;
+    height: 100px;
+    border: 22px solid #B77466;
+    border-radius: 50%;
+    bottom: -77px;
+    right: 50px;
+    opacity: 0.3;
+}
+
+.title{
+    font-weight: 500;
+    font-size: 1.5rem;
+    line-height: 1;
+    margin-bottom: 0.7rem;
+}
+.contact-info .title{
+    color: #B77466;
+}
+
+.desc{
+    display: flex;
+    color: #555;
+    margin: 0.7rem 0;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.info{
+    display: flex;
+    color: #555;
+    margin: 0.7rem 0;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.info i{
+    color: #B77466;
+}
+
+.info i:hover{
+    color: #555;
+}
+.social-media {
+    padding-top: 2rem;
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-start; 
+}
+
+.social-media p {
+    color: #555;
+    margin-bottom: 0.5rem; 
+}
+
+.social-icons {
+    display: flex;
+    flex-direction: row; 
+    gap: 0.5rem;
+}
+
+.social-icons a {
+    width: 35px;
+    height: 35px;
+    border-radius: 5px;
+    background: linear-gradient(45deg, #B77466, #b773665e);
+    text-align: center;
+    color: #fff;
+    line-height: 35px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    transform: scale(1.05);
+}
+.card-login{
+    background-color: #B77466;
+    position: relative;
+}
+.card-login::before{
+    content: "";
+    position: absolute;
+    width: 26px;
+    height: 26px;
+    background-color: #B77466;
+    transform: rotate(45deg);
+    top: 50px;
+    left: -13px;
+}
+
+.form-login{
+    padding: 5rem 2.2rem;
+    z-index: 10;
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+}
+
+.form-login .title{
+    color: #fff;
+}
+
+.input-box{
+    position: relative;
+    margin: 2rem 0;
+}
+
+.input{
+    width: 100%;
+    outline: none;
+    border: 2px solid #fafafa;
+    background: none;
+    padding: 0.6rem 1.2rem;
+    color: #fff;
+    font-weight: 500;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.input-box label{
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    padding: 0 0.4rem;
+    color: #fafafa;
+    font-size: 0.9rem;
+    font-weight: 400;
+    pointer-events: none;
+    z-index: 1000;
+    transition: 0.5s;
+}
+
+.input-box span{
+    position: absolute;
+    top: 0;
+    transform: translateY(-50%);
+    left: 25px;
+    font-size: 0.8rem;
+    padding: 0 .4rem;
+    pointer-events: none;
+    z-index: 500;
+    color: transparent;
+}
+.input-box span::before,
+.input-box span::after{
+    content: "";
+    position: absolute;
+    width: 10%;
+    opacity: 0;
+    transition: 0.3s;
+    height: 5px;
+    background-color: #B77466;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.input-box span::before{
+    left: 50%;
+}
+
+.input-box span::after{
+    right: 50%;
+}
+
+.input-box.focus label{
+    top: 0;
+    transform: translateY(-50%);
+    left: 25px;
+    font-size: 0.8rem;
+}
+
+.input-box.focus::before,
+.input-box.focus::after{
+    width: 50%;
+    opacity: 1;
+}
+.btn{
+    padding: 0.6rem 1.3rem;
+    background-color: #fff;
+    border: 2px solid #fafafa;
+    font-size: 0.95rem;
+    color: #B77466;
+    line-height: 1;
+    border-radius: 5px;
+    outline: none;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 0;
+    width: 100%;
+}
+
+.btn:hover{
+    background-color: transparent;
+    color: #fff;
+}
+
+/* Responsif */
+@media (max-width: 850px){
+    .content {
+        grid-template-columns: 1fr;
+    }
+    .contact-info{
+        display: none;
+    }
+}
